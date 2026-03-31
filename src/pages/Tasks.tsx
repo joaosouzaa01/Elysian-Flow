@@ -49,12 +49,12 @@ export const Tasks: React.FC = () => {
             {tasks.map((task) => (
               <div
                 key={task.id}
-                className={`group flex items-center gap-6 p-6 glass-card border border-white/5 hover:bg-white/10 transition-all duration-300 cursor-pointer tonal-depth ${
+                className={`group flex items-center gap-6 p-6 glass-card border border-black/5 hover:bg-black/10 transition-all duration-300 cursor-pointer tonal-depth ${
                   task.done ? 'opacity-60' : ''
                 }`}
               >
                 <button className={`w-8 h-8 rounded-full border-2 flex items-center justify-center transition-all duration-300 ${
-                  task.done ? 'bg-accent-gold border-accent-gold' : 'border-white/20 group-hover:border-accent-gold'
+                  task.done ? 'bg-accent-gold border-accent-gold' : 'border-black/20 group-hover:border-accent-gold'
                 }`}>
                   {task.done ? <CheckCircle2 className="w-5 h-5 text-bg-primary" /> : <Circle className="w-5 h-5 text-transparent" />}
                 </button>
@@ -67,7 +67,7 @@ export const Tasks: React.FC = () => {
                       <Clock className="w-4 h-4" />
                       {task.time}
                     </span>
-                    <span className="w-1.5 h-1.5 rounded-full bg-white/20" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-black/20" />
                     <span className="font-bold uppercase tracking-widest text-[10px] text-accent-gold">{task.category}</span>
                   </div>
                 </div>
@@ -91,14 +91,14 @@ export const Tasks: React.FC = () => {
               </div>
             </ProgressRing>
             <div className="mt-8 w-full grid grid-cols-2 gap-4">
-              <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
+              <div className="p-4 bg-black/5 rounded-2xl border border-black/5">
                 <p className="text-[10px] text-text-secondary uppercase tracking-widest mb-1">Streak</p>
                 <div className="flex items-center justify-center gap-2">
                   <Flame className="w-5 h-5 text-accent-gold" />
                   <span className="text-xl font-bold">12 Days</span>
                 </div>
               </div>
-              <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
+              <div className="p-4 bg-black/5 rounded-2xl border border-black/5">
                 <p className="text-[10px] text-text-secondary uppercase tracking-widest mb-1">Consistency</p>
                 <div className="flex items-center justify-center gap-2">
                   <Activity className="w-5 h-5 text-accent-teal" />
@@ -125,8 +125,8 @@ export const Tasks: React.FC = () => {
                 { title: 'Deep Work Session', time: '09:00 AM' },
                 { title: 'Weekly Planning', time: '11:30 AM' },
               ].map((item, i) => (
-                <div key={i} className="flex items-center gap-4 p-4 bg-white/5 rounded-2xl border border-white/5">
-                  <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center">
+                <div key={i} className="flex items-center gap-4 p-4 bg-black/5 rounded-2xl border border-black/5">
+                  <div className="w-10 h-10 rounded-xl bg-black/5 flex items-center justify-center">
                     <Calendar className="w-5 h-5 text-text-secondary" />
                   </div>
                   <div>

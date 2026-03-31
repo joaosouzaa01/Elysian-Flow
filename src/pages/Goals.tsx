@@ -36,9 +36,9 @@ export const Goals: React.FC = () => {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {personalGoals.map((goal, i) => (
-            <div key={i} className="glass-card p-8 border-l-4 tonal-depth group hover:bg-white/10 transition-all duration-300 cursor-pointer" style={{ borderLeftColor: goal.color }}>
+            <div key={i} className="glass-card p-8 border-l-4 tonal-depth group hover:bg-black/10 transition-all duration-300 cursor-pointer" style={{ borderLeftColor: goal.color }}>
               <div className="flex items-center justify-between mb-8">
-                <div className="p-3 bg-white/5 rounded-2xl group-hover:scale-110 transition-all duration-300">
+                <div className="p-3 bg-black/5 rounded-2xl group-hover:scale-110 transition-all duration-300">
                   <goal.icon className="w-8 h-8" style={{ color: goal.color }} />
                 </div>
                 <button className="p-2 text-text-secondary hover:text-text-primary">
@@ -50,7 +50,7 @@ export const Goals: React.FC = () => {
                 <p className="text-sm text-text-secondary">Deadline: {goal.deadline}</p>
                 <p className="text-lg font-bold" style={{ color: goal.color }}>{goal.progress}%</p>
               </div>
-              <div className="w-full h-3 bg-white/5 rounded-full overflow-hidden">
+              <div className="w-full h-3 bg-black/5 rounded-full overflow-hidden">
                 <div className="h-full transition-all duration-1000 ease-out" style={{ width: `${goal.progress}%`, backgroundColor: goal.color }} />
               </div>
             </div>
@@ -68,9 +68,9 @@ export const Goals: React.FC = () => {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {financialGoals.map((goal, i) => (
-            <div key={i} className="glass-card p-8 border-l-4 tonal-depth group hover:bg-white/10 transition-all duration-300 cursor-pointer" style={{ borderLeftColor: goal.color }}>
+            <div key={i} className="glass-card p-8 border-l-4 tonal-depth group hover:bg-black/10 transition-all duration-300 cursor-pointer" style={{ borderLeftColor: goal.color }}>
               <div className="flex items-center justify-between mb-8">
-                <div className="p-3 bg-white/5 rounded-2xl group-hover:scale-110 transition-all duration-300">
+                <div className="p-3 bg-black/5 rounded-2xl group-hover:scale-110 transition-all duration-300">
                   <goal.icon className="w-8 h-8" style={{ color: goal.color }} />
                 </div>
                 <button className="p-2 text-text-secondary hover:text-text-primary">
@@ -82,7 +82,7 @@ export const Goals: React.FC = () => {
                 <p className="text-sm text-text-secondary">Deadline: {goal.deadline}</p>
                 <p className="text-lg font-bold" style={{ color: goal.color }}>{goal.progress}%</p>
               </div>
-              <div className="w-full h-3 bg-white/5 rounded-full overflow-hidden">
+              <div className="w-full h-3 bg-black/5 rounded-full overflow-hidden">
                 <div className="h-full transition-all duration-1000 ease-out" style={{ width: `${goal.progress}%`, backgroundColor: goal.color }} />
               </div>
             </div>
@@ -97,7 +97,7 @@ export const Goals: React.FC = () => {
             <h2 className="text-3xl font-display font-bold mb-2">Vision Board</h2>
             <p className="text-text-secondary">Visualize your future to manifest your goals.</p>
           </div>
-          <button className="p-4 bg-white/5 rounded-2xl text-text-secondary hover:text-text-primary transition-all duration-300">
+          <button className="p-4 bg-black/5 rounded-2xl text-text-secondary hover:text-text-primary transition-all duration-300">
             <Plus className="w-6 h-6" />
           </button>
         </div>
@@ -111,7 +111,7 @@ export const Goals: React.FC = () => {
             <div key={i} className="relative group overflow-hidden rounded-3xl aspect-square">
               <img src={img} alt="Vision" className="w-full h-full object-cover transition-all duration-700 group-hover:scale-110" referrerPolicy="no-referrer" />
               <div className="absolute inset-0 bg-gradient-to-t from-bg-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-6">
-                <button className="w-full py-3 bg-white text-bg-primary rounded-xl font-bold text-sm flex items-center justify-center gap-2">
+                <button className="w-full py-3 bg-text-primary text-bg-primary rounded-xl font-bold text-sm flex items-center justify-center gap-2">
                   Explore <ArrowUpRight className="w-4 h-4" />
                 </button>
               </div>

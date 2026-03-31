@@ -24,7 +24,7 @@ export const NotepadFinance: React.FC = () => {
           <p className="text-text-secondary text-lg">Manage your thoughts and resources in one fluid space.</p>
         </div>
         <div className="flex items-center gap-4">
-          <button className="flex items-center gap-3 px-6 py-4 bg-bg-secondary border border-border-subtle text-text-primary rounded-2xl font-bold text-lg hover:bg-white/5 transition-all duration-300 tonal-depth">
+          <button className="flex items-center gap-3 px-6 py-4 bg-bg-secondary border border-border-subtle text-text-primary rounded-2xl font-bold text-lg hover:bg-black/5 transition-all duration-300 tonal-depth">
             <Plus className="w-6 h-6" />
             New Note
           </button>
@@ -42,17 +42,17 @@ export const NotepadFinance: React.FC = () => {
             <div className="flex items-center justify-between mb-8">
               <h2 className="text-2xl font-display font-bold">Recent Notes</h2>
               <div className="flex items-center gap-3">
-                <button className="p-3 bg-white/5 rounded-xl text-text-secondary hover:text-text-primary">
+                <button className="p-3 bg-black/5 rounded-xl text-text-secondary hover:text-text-primary">
                   <Search className="w-5 h-5" />
                 </button>
-                <button className="p-3 bg-white/5 rounded-xl text-text-secondary hover:text-text-primary">
+                <button className="p-3 bg-black/5 rounded-xl text-text-secondary hover:text-text-primary">
                   <Filter className="w-5 h-5" />
                 </button>
               </div>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {recentNotes.map((note, i) => (
-                <div key={i} className="group p-6 bg-white/5 rounded-3xl border border-white/5 hover:bg-white/10 transition-all duration-300 cursor-pointer tonal-depth">
+                <div key={i} className="group p-6 bg-black/5 rounded-3xl border border-black/5 hover:bg-black/10 transition-all duration-300 cursor-pointer tonal-depth">
                   <div className="flex items-center justify-between mb-4">
                     <span className="text-[10px] font-bold uppercase tracking-widest text-accent-gold">{note.category}</span>
                     <span className="text-xs text-text-secondary">{note.date}</span>
@@ -64,8 +64,8 @@ export const NotepadFinance: React.FC = () => {
                   </button>
                 </div>
               ))}
-              <div className="p-6 bg-white/5 rounded-3xl border border-dashed border-white/20 flex flex-col items-center justify-center text-center group hover:border-accent-gold transition-all duration-300 cursor-pointer">
-                <div className="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-all duration-300">
+              <div className="p-6 bg-black/5 rounded-3xl border border-dashed border-black/20 flex flex-col items-center justify-center text-center group hover:border-accent-gold transition-all duration-300 cursor-pointer">
+                <div className="w-12 h-12 bg-black/5 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-all duration-300">
                   <Plus className="w-6 h-6 text-text-secondary group-hover:text-accent-gold" />
                 </div>
                 <p className="text-sm font-bold text-text-secondary group-hover:text-text-primary">Create New Note</p>
@@ -77,15 +77,15 @@ export const NotepadFinance: React.FC = () => {
           <div className="glass-card p-8 tonal-depth">
             <h3 className="text-xl font-display font-bold mb-6">Quick Thought</h3>
             <textarea 
-              className="w-full h-40 bg-white/5 border border-white/5 rounded-2xl p-6 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300 resize-none"
+              className="w-full h-40 bg-black/5 border border-black/5 rounded-2xl p-6 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300 resize-none"
               placeholder="What's on your mind?"
             />
             <div className="flex items-center justify-between mt-6">
               <div className="flex items-center gap-3">
-                <button className="p-3 bg-white/5 rounded-xl text-text-secondary hover:text-text-primary">
+                <button className="p-3 bg-black/5 rounded-xl text-text-secondary hover:text-text-primary">
                   <NotebookPen className="w-5 h-5" />
                 </button>
-                <button className="p-3 bg-white/5 rounded-xl text-text-secondary hover:text-text-primary">
+                <button className="p-3 bg-black/5 rounded-xl text-text-secondary hover:text-text-primary">
                   <Calendar className="w-5 h-5" />
                 </button>
               </div>
@@ -130,7 +130,7 @@ export const NotepadFinance: React.FC = () => {
             </div>
             <div className="space-y-4">
               {recentSpending.map((item, i) => (
-                <div key={i} className="flex items-center justify-between p-5 bg-white/5 rounded-2xl border border-white/5 hover:bg-white/10 transition-all duration-300 cursor-pointer">
+                <div key={i} className="flex items-center justify-between p-5 bg-black/5 rounded-2xl border border-black/5 hover:bg-black/10 transition-all duration-300 cursor-pointer">
                   <div className="flex items-center gap-5">
                     <div className={`w-12 h-12 rounded-xl flex items-center justify-center ${item.amount > 0 ? 'bg-accent-teal/20 text-accent-teal' : 'bg-accent-rose/20 text-accent-rose'}`}>
                       {item.amount > 0 ? <ArrowUpRight className="w-6 h-6" /> : <ArrowDownRight className="w-6 h-6" />}
@@ -154,16 +154,16 @@ export const NotepadFinance: React.FC = () => {
             <div className="space-y-4">
               <input 
                 type="text" 
-                className="w-full bg-white/5 border border-white/5 rounded-2xl p-4 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300"
+                className="w-full bg-black/5 border border-black/5 rounded-2xl p-4 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300"
                 placeholder="Description"
               />
               <div className="grid grid-cols-2 gap-4">
                 <input 
                   type="number" 
-                  className="w-full bg-white/5 border border-white/5 rounded-2xl p-4 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300"
+                  className="w-full bg-black/5 border border-black/5 rounded-2xl p-4 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300"
                   placeholder="Amount"
                 />
-                <select className="w-full bg-white/5 border border-white/5 rounded-2xl p-4 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300 text-text-secondary">
+                <select className="w-full bg-black/5 border border-black/5 rounded-2xl p-4 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300 text-text-secondary">
                   <option>Category</option>
                   <option>Health</option>
                   <option>Work</option>

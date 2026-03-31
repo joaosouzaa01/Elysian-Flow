@@ -40,7 +40,7 @@ export const Login: React.FC = () => {
               <input 
                 type="email" 
                 required
-                className="w-full bg-white/5 border border-white/5 rounded-2xl py-4 pl-12 pr-4 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300"
+                className="w-full bg-black/5 border border-black/5 rounded-2xl py-4 pl-12 pr-4 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300"
                 placeholder="alex@rivera.com"
               />
             </div>
@@ -53,7 +53,7 @@ export const Login: React.FC = () => {
               <input 
                 type={showPassword ? 'text' : 'password'} 
                 required
-                className="w-full bg-white/5 border border-white/5 rounded-2xl py-4 pl-12 pr-12 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300"
+                className="w-full bg-black/5 border border-black/5 rounded-2xl py-4 pl-12 pr-12 text-lg focus:outline-none focus:border-accent-gold transition-all duration-300"
                 placeholder="••••••••"
               />
               <button 
@@ -68,7 +68,7 @@ export const Login: React.FC = () => {
 
           <div className="flex items-center justify-between text-sm">
             <label className="flex items-center gap-2 cursor-pointer group">
-              <input type="checkbox" className="w-4 h-4 rounded border-white/10 bg-white/5 text-accent-gold focus:ring-accent-gold" />
+              <input type="checkbox" className="w-4 h-4 rounded border-black/10 bg-black/5 text-accent-gold focus:ring-accent-gold" />
               <span className="text-text-secondary group-hover:text-text-primary transition-colors">Remember me</span>
             </label>
             <button type="button" className="text-accent-gold font-bold hover:underline">Forgot password?</button>
@@ -84,7 +84,7 @@ export const Login: React.FC = () => {
 
         <div className="mt-10 text-center">
           <p className="text-text-secondary text-sm">
-            Don't have an account? <button className="text-accent-gold font-bold hover:underline">Create one</button>
+            Don't have an account? <button type="button" onClick={() => navigate('/register')} className="text-accent-gold font-bold hover:underline">Create one</button>
           </p>
         </div>
       </motion.div>

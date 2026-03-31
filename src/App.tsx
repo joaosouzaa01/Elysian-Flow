@@ -11,6 +11,7 @@ import { Goals } from './pages/Goals';
 import { NotepadFinance } from './pages/NotepadFinance';
 import { Settings } from './pages/Settings';
 import { Login } from './pages/Login';
+import { Register } from './pages/Register';
 import { Verify } from './pages/Verify';
 
 export default function App() {
@@ -19,6 +20,7 @@ export default function App() {
       <Routes>
         {/* Auth Routes */}
         <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
         <Route path="/verify" element={<Verify />} />
 
         {/* Main App Routes */}

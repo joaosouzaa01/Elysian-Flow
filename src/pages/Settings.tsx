@@ -40,7 +40,7 @@ export const Settings: React.FC = () => {
       {/* Profile Header */}
       <div className="glass-card p-8 tonal-depth flex flex-col md:flex-row items-center gap-8 bg-bg-secondary/60">
         <div className="relative group">
-          <div className="w-32 h-32 rounded-full bg-white/10 flex items-center justify-center overflow-hidden border-4 border-accent-gold/20">
+          <div className="w-32 h-32 rounded-full bg-black/10 flex items-center justify-center overflow-hidden border-4 border-accent-gold/20">
             <User className="w-16 h-16 text-text-secondary" />
           </div>
           <button className="absolute bottom-0 right-0 p-2 bg-accent-gold text-bg-primary rounded-full shadow-lg hover:scale-110 transition-all duration-300">
@@ -59,7 +59,7 @@ export const Settings: React.FC = () => {
             <button className="px-6 py-2 bg-accent-gold text-bg-primary rounded-xl font-bold text-sm hover:scale-[1.02] transition-all duration-300">
               Edit Profile
             </button>
-            <button className="px-6 py-2 bg-white/5 border border-white/10 text-text-primary rounded-xl font-bold text-sm hover:bg-white/10 transition-all duration-300">
+            <button className="px-6 py-2 bg-black/5 border border-black/10 text-text-primary rounded-xl font-bold text-sm hover:bg-black/10 transition-all duration-300">
               View Public Page
             </button>
           </div>
@@ -77,12 +77,12 @@ export const Settings: React.FC = () => {
               {section.items.map((item, itemIdx) => (
                 <button
                   key={itemIdx}
-                  className={`w-full flex items-center justify-between p-6 hover:bg-white/5 transition-all duration-300 group ${
-                    itemIdx !== section.items.length - 1 ? 'border-b border-white/5' : ''
+                  className={`w-full flex items-center justify-between p-6 hover:bg-black/5 transition-all duration-300 group ${
+                    itemIdx !== section.items.length - 1 ? 'border-b border-black/5' : ''
                   }`}
                 >
                   <div className="flex items-center gap-5">
-                    <div className={`p-3 bg-white/5 rounded-2xl group-hover:scale-110 transition-all duration-300 ${item.color}`}>
+                    <div className={`p-3 bg-black/5 rounded-2xl group-hover:scale-110 transition-all duration-300 ${item.color}`}>
                       <item.icon className="w-6 h-6" />
                     </div>
                     <div className="text-left">
@@ -117,7 +117,7 @@ export const Settings: React.FC = () => {
       </div>
 
       {/* Danger Zone */}
-      <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div className="pt-10 border-t border-black/5 flex flex-col md:flex-row items-center justify-between gap-6">
         <div>
           <h3 className="text-xl font-display font-bold text-accent-rose">Danger Zone</h3>
           <p className="text-text-secondary text-sm">Once you delete your account, there is no going back. Please be certain.</p>

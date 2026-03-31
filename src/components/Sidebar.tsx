@@ -28,7 +28,7 @@ export const Sidebar: React.FC = () => {
               `flex items-center gap-4 px-4 py-3.5 rounded-2xl transition-all duration-300 ${
                 isActive
                   ? 'bg-accent-gold/10 text-accent-gold'
-                  : 'text-text-secondary hover:bg-white/5 hover:text-text-primary'
+                  : 'text-text-secondary hover:bg-black/5 hover:text-text-primary'
               }`
             }
           >
@@ -45,7 +45,7 @@ export const Sidebar: React.FC = () => {
             `flex items-center gap-4 px-4 py-3.5 rounded-2xl transition-all duration-300 ${
               isActive
                 ? 'bg-accent-gold/10 text-accent-gold'
-                : 'text-text-secondary hover:bg-white/5 hover:text-text-primary'
+                : 'text-text-secondary hover:bg-black/5 hover:text-text-primary'
             }`
           }
         >
@@ -53,7 +53,7 @@ export const Sidebar: React.FC = () => {
           <span className="font-medium">Settings</span>
         </NavLink>
         <div className="flex items-center gap-4 px-4 py-3.5 mt-4">
-          <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center overflow-hidden">
+          <div className="w-10 h-10 rounded-full bg-black/10 flex items-center justify-center overflow-hidden">
             <User className="w-6 h-6 text-text-secondary" />
           </div>
           <div className="flex-1 min-w-0">

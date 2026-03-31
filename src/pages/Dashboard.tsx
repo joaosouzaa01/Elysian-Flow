@@ -50,8 +50,8 @@ export const Dashboard: React.FC = () => {
                 { label: 'Q2 Strategy Review', done: true },
                 { label: 'Client Presentation', done: false },
               ].map((task, i) => (
-                <div key={i} className="flex items-center gap-3 p-4 bg-white/5 rounded-2xl border border-white/5">
-                  <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center ${task.done ? 'bg-accent-gold border-accent-gold' : 'border-white/20'}`}>
+                <div key={i} className="flex items-center gap-3 p-4 bg-black/5 rounded-2xl border border-black/5">
+                  <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center ${task.done ? 'bg-accent-gold border-accent-gold' : 'border-black/20'}`}>
                     {task.done && <Activity className="w-3 h-3 text-bg-primary" />}
                   </div>
                   <span className={`flex-1 text-left font-medium ${task.done ? 'text-text-secondary line-through' : 'text-text-primary'}`}>{task.label}</span>
@@ -78,7 +78,7 @@ export const Dashboard: React.FC = () => {
                   <p className="text-sm text-text-secondary mb-1">Weekly Progress</p>
                   <p className="text-2xl font-display font-bold">4/5 Days</p>
                 </div>
-                <div className="w-24 h-2 bg-white/5 rounded-full overflow-hidden">
+                <div className="w-24 h-2 bg-black/5 rounded-full overflow-hidden">
                   <div className="h-full bg-accent-teal w-[80%]" />
                 </div>
               </div>
@@ -97,7 +97,7 @@ export const Dashboard: React.FC = () => {
                   <p className="text-sm text-text-secondary mb-1">Target: $12,000</p>
                   <p className="text-2xl font-display font-bold">$8,450</p>
                 </div>
-                <div className="w-24 h-2 bg-white/5 rounded-full overflow-hidden">
+                <div className="w-24 h-2 bg-black/5 rounded-full overflow-hidden">
                   <div className="h-full bg-accent-gold w-[70%]" />
                 </div>
               </div>
@@ -125,7 +125,7 @@ export const Dashboard: React.FC = () => {
                       <stop offset="95%" stopColor="#D4AF37" stopOpacity={0}/>
                     </linearGradient>
                   </defs>
-                  <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="rgba(255,255,255,0.05)" />
+                  <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="rgba(0,0,0,0.05)" />
                   <XAxis 
                     dataKey="name" 
                     axisLine={false} 
@@ -167,7 +167,7 @@ export const Dashboard: React.FC = () => {
               { title: 'Philosophy Masterclass', time: 'Tomorrow, 10:00 AM', type: 'Personal' },
               { title: 'Quarterly Tax Filing', time: 'Friday, 02:00 PM', type: 'Finance' },
             ].map((reminder, i) => (
-              <div key={i} className="flex items-center justify-between p-5 bg-white/5 rounded-2xl border border-white/5 hover:bg-white/10 transition-all duration-300 cursor-pointer">
+              <div key={i} className="flex items-center justify-between p-5 bg-black/5 rounded-2xl border border-black/5 hover:bg-black/10 transition-all duration-300 cursor-pointer">
                 <div className="flex items-center gap-5">
                   <div className={`w-12 h-12 rounded-xl flex items-center justify-center ${reminder.type === 'Personal' ? 'bg-accent-teal/20 text-accent-teal' : 'bg-accent-gold/20 text-accent-gold'}`}>
                     <Bell className="w-6 h-6" />

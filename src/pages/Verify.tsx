@@ -73,7 +73,7 @@ export const Verify: React.FC = () => {
                 value={digit}
                 onChange={(e) => handleChange(i, e.target.value)}
                 onKeyDown={(e) => handleKeyDown(i, e)}
-                className="w-12 h-16 bg-white/5 border border-white/5 rounded-xl text-center text-2xl font-bold focus:outline-none focus:border-accent-teal focus:bg-white/10 transition-all duration-300"
+                className="w-12 h-16 bg-black/5 border border-black/5 rounded-xl text-center text-2xl font-bold focus:outline-none focus:border-accent-teal focus:bg-black/10 transition-all duration-300"
               />
             ))}
           </div>

@@ -1,6 +1,6 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
-import { LayoutDashboard, CheckSquare, Target, NotebookPen, Settings, LogOut, User } from 'lucide-react';
+import { LayoutDashboard, CheckSquare, Target, NotebookPen, Settings, LogOut, User, LineChart, ShieldCheck } from 'lucide-react';
 
 export const Sidebar: React.FC = () => {
   const navItems = [
@@ -8,6 +8,8 @@ export const Sidebar: React.FC = () => {
     { icon: CheckSquare, label: 'Daily Tasks', path: '/tasks' },
     { icon: Target, label: 'Goals Manager', path: '/goals' },
     { icon: NotebookPen, label: 'Notepad & Finance', path: '/notepad' },
+    { icon: LineChart, label: 'Investments', path: '/investments' },
+    { icon: ShieldCheck, label: 'Admin Panel', path: '/admin' },
   ];
 
   return (

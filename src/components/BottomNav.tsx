@@ -1,13 +1,14 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
-import { LayoutDashboard, CheckSquare, Target, NotebookPen } from 'lucide-react';
+import { LayoutDashboard, CheckSquare, Target, NotebookPen, LineChart } from 'lucide-react';
 
 export const BottomNav: React.FC = () => {
   const navItems = [
     { icon: LayoutDashboard, label: 'Dashboard', path: '/' },
     { icon: CheckSquare, label: 'Tasks', path: '/tasks' },
     { icon: Target, label: 'Goals', path: '/goals' },
-    { icon: NotebookPen, label: 'Notepad', path: '/notepad' },
+    { icon: NotebookPen, label: 'Notes', path: '/notepad' },
+    { icon: LineChart, label: 'Invest', path: '/investments' },
   ];
 
   return (

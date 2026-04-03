@@ -13,10 +13,14 @@ import { Settings } from './pages/Settings';
 import { Login } from './pages/Login';
 import { Register } from './pages/Register';
 import { Verify } from './pages/Verify';
+import { Investments } from './pages/Investments';
+import { Admin } from './pages/Admin';
+import { AppProvider } from './context/AppContext';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <AppProvider>
+      <BrowserRouter>
       <Routes>
         {/* Auth Routes */}
         <Route path="/login" element={<Login />} />
@@ -29,12 +33,15 @@ export default function App() {
           <Route path="/tasks" element={<Tasks />} />
           <Route path="/goals" element={<Goals />} />
           <Route path="/notepad" element={<NotepadFinance />} />
+          <Route path="/investments" element={<Investments />} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/admin" element={<Admin />} />
         </Route>
 
         {/* Fallback */}
         <Route path="*" element={<Navigate to="/login" replace />} />
       </Routes>
     </BrowserRouter>
+    </AppProvider>
   );
 }

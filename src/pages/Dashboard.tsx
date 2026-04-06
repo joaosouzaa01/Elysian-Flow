@@ -46,7 +46,7 @@ export const Dashboard: React.FC = () => {
 
   const doneCount = tasks.filter(t => t.done).length;
   const progressPercent = tasks.length > 0 ? Math.round((doneCount / tasks.length) * 100) : 0;
-  
+
   const notifications = [
     { id: 1, title: 'Client Presentation', status: 'Em atraso', time: 'Atrasado há 2 horas', type: 'urgent' },
     { id: 2, title: 'Revisão de Estratégia Q2', status: 'Expira amanhã', time: 'Faltam 14h', type: 'warning' }
@@ -56,10 +56,10 @@ export const Dashboard: React.FC = () => {
   const currentMonth = today.toLocaleString('default', { month: 'long' });
   const currentYear = today.getFullYear();
   const currentDay = today.getDate();
-  
+
   const daysInMonth = new Date(currentYear, today.getMonth() + 1, 0).getDate();
   const firstDayOfMonth = new Date(currentYear, today.getMonth(), 1).getDay();
-  
+
   const days = [];
   for (let i = 0; i < firstDayOfMonth; i++) days.push(null);
   for (let i = 1; i <= daysInMonth; i++) days.push(i);
@@ -74,7 +74,7 @@ export const Dashboard: React.FC = () => {
         </div>
         <div className="flex items-center gap-4">
           <div className="relative">
-            <button 
+            <button
               onClick={() => setIsNotificationsOpen(!isNotificationsOpen)}
               className={`p-3 relative border border-border-subtle rounded-2xl transition-all duration-300 ${isNotificationsOpen ? 'bg-black/5 text-text-primary' : 'bg-bg-secondary text-text-secondary hover:text-text-primary'}`}
             >
@@ -107,7 +107,7 @@ export const Dashboard: React.FC = () => {
                     </div>
                   )}
                 </div>
-                <div 
+                <div
                   onClick={() => navigate('/tasks')}
                   className="p-3 text-center bg-black/5 hover:bg-black/10 transition-colors cursor-pointer"
                 >
@@ -117,7 +117,7 @@ export const Dashboard: React.FC = () => {
             )}
           </div>
           <div className="relative">
-            <button 
+            <button
               onClick={() => setIsCalendarOpen(!isCalendarOpen)}
               className={`p-3 border border-border-subtle rounded-2xl transition-all duration-300 ${isCalendarOpen ? 'bg-black/5 text-text-primary' : 'bg-bg-secondary text-text-secondary hover:text-text-primary'}`}
             >
@@ -136,15 +136,14 @@ export const Dashboard: React.FC = () => {
                 </div>
                 <div className="grid grid-cols-7 gap-2">
                   {days.map((day, i) => (
-                    <div 
-                      key={i} 
-                      className={`h-8 flex items-center justify-center rounded-lg text-sm font-medium ${
-                        day === currentDay 
-                          ? 'bg-accent-gold text-bg-primary font-bold shadow-lg' 
-                          : day 
-                            ? 'text-text-primary hover:bg-black/5 cursor-pointer transition-colors' 
+                    <div
+                      key={i}
+                      className={`h-8 flex items-center justify-center rounded-lg text-sm font-medium ${day === currentDay
+                          ? 'bg-accent-gold text-bg-primary font-bold shadow-lg'
+                          : day
+                            ? 'text-text-primary hover:bg-black/5 cursor-pointer transition-colors'
                             : ''
-                      }`}
+                        }`}
                     >
                       {day || ''}
                     </div>
@@ -174,10 +173,10 @@ export const Dashboard: React.FC = () => {
                 <span className="text-sm font-bold text-accent-teal">85% Concluído</span>
               </div>
             </div>
-            
+
             <form onSubmit={handleAddTask} className="w-full flex items-center gap-2 mb-2">
-              <input 
-                type="text" 
+              <input
+                type="text"
                 value={newTask}
                 onChange={e => setNewTask(e.target.value)}
                 placeholder="Nova tarefa diária..."
@@ -192,7 +191,7 @@ export const Dashboard: React.FC = () => {
               {tasks.map((task) => (
                 <div key={task.id} className="flex items-center justify-between p-3 bg-black/5 rounded-2xl border border-black/5 group hover:bg-black/10 transition-colors">
                   <div className="flex items-center gap-3 overflow-hidden">
-                    <button 
+                    <button
                       onClick={() => handleToggleTask(task.id)}
                       className={`w-5 h-5 shrink-0 rounded-full border-2 flex items-center justify-center transition-all ${task.done ? 'bg-accent-gold border-accent-gold' : 'border-black/20 hover:border-accent-gold'}`}
                     >
@@ -200,7 +199,7 @@ export const Dashboard: React.FC = () => {
                     </button>
                     <span className={`text-left font-medium text-sm truncate ${task.done ? 'text-text-secondary line-through' : 'text-text-primary'}`}>{task.title}</span>
                   </div>
-                  <button 
+                  <button
                     onClick={() => handleDeleteTask(task.id)}
                     className="opacity-0 group-hover:opacity-100 p-1.5 text-text-secondary hover:text-accent-rose hover:bg-accent-rose/10 rounded-lg transition-all"
                   >
@@ -269,30 +268,30 @@ export const Dashboard: React.FC = () => {
                 <AreaChart data={spendingData}>
                   <defs>
                     <linearGradient id="colorValue" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="5%" stopColor="#D4AF37" stopOpacity={0.3}/>
-                      <stop offset="95%" stopColor="#D4AF37" stopOpacity={0}/>
+                      <stop offset="5%" stopColor="#D4AF37" stopOpacity={0.3} />
+                      <stop offset="95%" stopColor="#D4AF37" stopOpacity={0} />
                     </linearGradient>
                   </defs>
                   <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="rgba(0,0,0,0.05)" />
-                  <XAxis 
-                    dataKey="name" 
-                    axisLine={false} 
-                    tickLine={false} 
+                  <XAxis
+                    dataKey="name"
+                    axisLine={false}
+                    tickLine={false}
                     tick={{ fill: '#A1A1AA', fontSize: 12 }}
                     dy={10}
                   />
                   <YAxis hide />
-                  <Tooltip 
+                  <Tooltip
                     contentStyle={{ backgroundColor: '#141414', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '12px' }}
                     itemStyle={{ color: '#FFFFFF' }}
                   />
-                  <Area 
-                    type="monotone" 
-                    dataKey="value" 
-                    stroke="#D4AF37" 
+                  <Area
+                    type="monotone"
+                    dataKey="value"
+                    stroke="#D4AF37"
                     strokeWidth={3}
-                    fillOpacity={1} 
-                    fill="url(#colorValue)" 
+                    fillOpacity={1}
+                    fill="url(#colorValue)"
                   />
                 </AreaChart>
               </ResponsiveContainer>
